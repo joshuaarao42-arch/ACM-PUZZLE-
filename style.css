@@ -64,6 +64,11 @@ button.sound { padding: 6px 14px; font-size: .82rem; }
 /* Eight labels do not fit on a phone. The level is also shown on the puzzle card. */
 @media (max-width: 760px) { .node span { display: none; } }
 
+/* Score */
+.score { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; margin-bottom: 18px; font-family: var(--mono); font-size: .9rem; color: var(--muted); }
+.score b { color: var(--text); font-weight: 600; }
+.score button { margin-left: auto; padding: 6px 14px; font-size: .82rem; }
+
 /* Cards and layout */
 .grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 22px; }
 @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
