@@ -19,6 +19,10 @@ Use the **cipher wheel** to test shifts, type the decoded message, and press **D
 Correct answer: **ACCESS GRANTED** and **PROCEED TO NEXT PAGE** appears.
 Wrong answer: **ACCESS DENIED**.
 
+## Score
+
+Each sector is worth 100 points, plus up to 50 for speed (one point less every 3 seconds). A hint costs 25 and each wrong answer costs 10. You always get at least 10. Your best full run is saved in the browser, and **Start over** begins a new one.
+
 ## Run It
 
 Open `index.html` in any browser. No install, backend, or login needed.

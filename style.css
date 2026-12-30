@@ -60,6 +60,11 @@ header { display: flex; flex-wrap: wrap; align-items: center; justify-content: s
 .node.active i { border-color: var(--glow-blue); color: var(--glow-blue); box-shadow: 0 0 14px rgba(76,195,255,.5); }
 .node.done i { background: var(--ok); border-color: var(--ok); color: #031a14; box-shadow: 0 0 14px rgba(93,242,196,.5); }
 
+/* Score */
+.score { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; margin-bottom: 18px; font-family: var(--mono); font-size: .9rem; color: var(--muted); }
+.score b { color: var(--text); font-weight: 600; }
+.score button { margin-left: auto; padding: 6px 14px; font-size: .82rem; }
+
 /* Cards and layout */
 .grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 22px; }
 @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
