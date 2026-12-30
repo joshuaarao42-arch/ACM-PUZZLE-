@@ -26,6 +26,10 @@ Wrong answer: **ACCESS DENIED**.
 
 Open `index.html` in any browser. No install, backend, or login needed.
 
+## Sound
+
+Short sound effects play for the wheel, right and wrong answers, and opening the next sector. They are made in the browser, so there are no audio files. Use the **Sound** button at the top to turn them off. Your choice is remembered.
+
 ## Customize
 
 - **Puzzles:** edit the `PUZZLES` list in `script.js`. Set a `plain` message and a `shift`, and the encrypted text is generated for you.
