@@ -50,6 +50,8 @@ header { display: flex; flex-wrap: wrap; align-items: center; justify-content: s
   background: linear-gradient(100deg, #fff 10%, var(--glow-blue) 55%, var(--violet)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .hero p { margin-top: 12px; color: var(--muted); max-width: 52ch; }
 
+button.sound { padding: 6px 14px; font-size: .82rem; }
+
 /* Progress track */
 .track { position: relative; display: flex; justify-content: space-between; margin: 34px 0 30px; padding: 0 4px; }
 .track::before, .track .fill { content: ""; position: absolute; top: 14px; left: 18px; height: 2px; border-radius: 2px; }
