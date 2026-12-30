@@ -59,6 +59,8 @@ header { display: flex; flex-wrap: wrap; align-items: center; justify-content: s
 .node i { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-style: normal; font-family: var(--mono); font-size: .8rem; background: var(--navy); border: 1px solid var(--glass-line); transition: .4s; }
 .node.active i { border-color: var(--glow-blue); color: var(--glow-blue); box-shadow: 0 0 14px rgba(76,195,255,.5); }
 .node.done i { background: var(--ok); border-color: var(--ok); color: #031a14; box-shadow: 0 0 14px rgba(93,242,196,.5); }
+/* Eight labels do not fit on a phone. The level is also shown on the puzzle card. */
+@media (max-width: 760px) { .node span { display: none; } }
 
 /* Cards and layout */
 .grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 22px; }
