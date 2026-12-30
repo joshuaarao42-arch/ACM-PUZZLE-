@@ -9,6 +9,12 @@ const PUZZLES = [
     hint: "This shift is exactly halfway around the 26-letter alphabet. Applying it twice returns the original." },
   { name: "Dark nebula",     level: "Commander", shift: 11, plain: "THE SIGNAL IS HIDDEN IN PLAIN SIGHT",
     hint: "No shift given. Spot the two-letter word: IS was encrypted as TD. How far did I move?" },
+  { name: "Silent comet",    level: "Captain",   shift: 17, plain: "MEET ME WHERE THE COMET ENDS",
+    hint: "No shift given. E is the most used letter in this message. Find the most used letter above and line it up with E." },
+  { name: "Broken beacon",   level: "Commodore", shift: 21, plain: "EVERY ORBIT LEADS HOME",
+    hint: "Take the fingers on one hand away from the letters in the alphabet." },
+  { name: "Event horizon",   level: "Marshal",   shift: 23, plain: "THE STARS HIDE THE WAY OUT",
+    hint: "No shift given. One three-letter word appears twice, and it is the most common word in English." },
   { name: "Mission control", level: "Admiral",   shift: 9,  plain: "WELCOME TO THE ACM USTP CDO MISSION CONTROL",
     hint: "Count the letters in ACM, then multiply by 3." }
 ];

@@ -14,7 +14,10 @@ Use the **cipher wheel** to test shifts, type the decoded message, and press **D
 | 2      | Navigator | Shift is hinted with a riddle      |
 | 3      | Pilot     | Halfway around the alphabet        |
 | 4      | Commander | No shift given, find it from a clue |
-| 5      | Admiral   | Solve the shift, then the message  |
+| 5      | Captain   | Find the most used letter          |
+| 6      | Commodore | Count backwards from the alphabet  |
+| 7      | Marshal   | Spot a word that repeats           |
+| 8      | Admiral   | Solve the shift, then the message  |
 
 Correct answer: **ACCESS GRANTED** and **PROCEED TO NEXT PAGE** appears.
 Wrong answer: **ACCESS DENIED**.
